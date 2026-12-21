@@ -1,0 +1,11 @@
+---
+ - name: this playbook on usecase of dnf
+   hosts: all
+   become: yes
+   tasks:
+    - name: install apache webserver
+      ansible.builtin.dnf:
+        name: httpd
+        state: present
+
+        
