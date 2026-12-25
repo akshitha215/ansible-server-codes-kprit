@@ -24,20 +24,25 @@
         mode: '0644'
     - name: write content to index.html file
       ansible.builtin.copy:
-        content: "<html>
-               <body>
-               <h1>my college name is kprit</h1>
-               <p>my name is akshitha</p>
-               <h2>Departements</h2>
-               <ul>
-                <li>Computer Science</li>
-                <li>Electrical</li>
-                <li>Electronics</li>
-                <li>Mechanical</li>
-                <li>Civil</li>
-                </ul>
-               <h2> designed by akshitha</h2>
-               <h3><a href='docker architecture.png' target='_blank'>Here is the Docker Architecture</a></h3>
-               </body>
-               </html>"
-        mode: '0644'
+        content: 
+          <html>
+          <head>
+            <title>My college Project<title>
+          <head>
+
+          <body>
+          <h1>my college name is kprit</h1>
+          <p>designed by akshitha</p>
+          <h2>Departements</h2>
+          <ul>
+            <li>Computer Science</li>
+            <li>Electrical</li>
+            <li>Electronics</li>
+            <li>Mechanical</li>
+            <li>Civil</li>
+          </ul>
+               
+          <h3><a href='https://raw.githubusercontent.com/akshitha215/ansible-server-codes-kprit/blob/30f1017a357a04b5033fa6fe19fc6a94189ffa77/docker%20architecture.png?raw=true' target='_blank'>Here is the Docker Architecture</a></h3>
+          </body>
+          </html>
+        
