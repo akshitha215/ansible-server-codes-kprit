@@ -45,4 +45,7 @@
           <h3><a href='https://raw.githubusercontent.com/akshitha215/ansible-server-codes-kprit/blob/30f1017a357a04b5033fa6fe19fc6a94189ffa77/docker%20architecture.png?raw=true' target='_blank'>Here is the Docker Architecture</a></h3>
           </body>
           </html>
+        dest: /var/www/html/index.html
+        mode: '0644'
+        
         
